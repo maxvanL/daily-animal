@@ -1,5 +1,5 @@
 {
-  "versionCode": 3,
-  "versionName": "0.3.0",
-  "notes": "The app now tells you when a new version is out, with a button to the download page (maxvanl.github.io/daily-animal), where you can always get the newest version. Install this APK over the old one; your widgets and settings are kept."
+  "versionCode": 4,
+  "versionName": "0.4.0",
+  "notes": "New setting: Photo life stage. Choose Adult to see grown-up animals (a butterfly instead of a caterpillar) or Young for juveniles, larvae and nymphs. The widget picks photos people tagged with that life stage, even if they fit the widget a bit less well. Install this APK over the old one; your widgets and settings are kept."
 }
